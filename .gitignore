@@ -1,0 +1,35 @@
+# Python environments
+.venv/
+venv/
+**/.venv/
+**/venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets
+Blood Detection/dataset/
+driver_monitoring_system/datasets/
+
+# Temporary files
+tempCodeRunnerFile.py
+
+# Large model - host separately
+final_iot_alerting_project/model.pth
+
+# Empty model
+driver_monitoring_system/models/eye_cnn_model.h5
+
+# Editor settings
+.vscode/
+**/.vscode/
+
+# Empty driver monitoring entry point
+driver_monitoring_system/main.py
