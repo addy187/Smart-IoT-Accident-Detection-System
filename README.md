@@ -1,6 +1,6 @@
 # Smart IoT-Based Accident Detection and Response System (ADRS)
 
-An AI and IoT-based accident detection and emergency alerting system.
+An AI and IoT-based accident detection and emergency alerting systems
 
 ## Project Modules
 
